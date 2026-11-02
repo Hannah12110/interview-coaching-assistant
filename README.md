@@ -21,7 +21,7 @@
 4. 生成岗位定制版简历  
 5. 识别 hard gap / improvable gap / bonus gap  
 6. 更新投递跟踪表  
-7. 生成公司风格的面试问题与面试备考稿  
+7. 生成公司风格的面试问题与面试备考稿（含业务能力迁移 + 业务场景题模块）  
 8. 衔接面试复盘 workflow（见 [interview-review/](interview-review/SKILL.md)）  
 
 ## 适合什么时候用
@@ -52,6 +52,7 @@
 - [references/master-profile-template.md](references/master-profile-template.md)
 - [references/application-tracker-schema.md](references/application-tracker-schema.md)
 - [references/interview-question-generation.md](references/interview-question-generation.md)
+- [references/business-scenario-transfer.md](references/business-scenario-transfer.md) — 业务能力迁移表 + 公司业务场景题模块（跨行业 / 跨专业求职必备）
 - [interview-review/SKILL.md](interview-review/SKILL.md) — 面试复盘子流程（含 references/framework.md、references/visualization.md）
 
 ## 一句话总结

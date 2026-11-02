@@ -61,6 +61,8 @@ Use the smallest relevant reference set for the current task.
   - [application-tracker-schema.md](references/application-tracker-schema.md)
 - For generating likely interviewer questions after a tailored resume is done:
   - [interview-question-generation.md](references/interview-question-generation.md)
+- For business capability transfer arguments and company-specific scenario questions:
+  - [business-scenario-transfer.md](references/business-scenario-transfer.md)
 - For a maintenance-oriented map of the whole workflow:
   - [workflow-overview.md](references/workflow-overview.md)
 
@@ -155,7 +157,11 @@ Before generating questions:
 
 Keep the default scope to a 30 to 45 minute interview rather than a massive question bank.
 
-When handling this step, use [interview-question-generation.md](references/interview-question-generation.md).
+When preparing for a role whose business differs from the user's past experience (cross-industry, cross-major, or role transition), also produce:
+- a business capability transfer map: for each transferable capability, pair resume-verifiable evidence with the target role's business scenario and a recitable transfer argument
+- 4 to 6 company-specific business scenario questions bound to the company's real products, users, metrics, and constraints, each with intent, answer skeleton, recitable answer, and likely follow-ups
+
+When handling this step, use [interview-question-generation.md](references/interview-question-generation.md); for the transfer map and scenario questions above, use [business-scenario-transfer.md](references/business-scenario-transfer.md).
 
 ### 7. Diagnose Gaps Explicitly
 

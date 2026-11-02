@@ -98,6 +98,8 @@ Questions about:
 - prioritization
 - cross-functional collaboration
 
+When the role's business differs from the user's past experience, do not stop at generic cases: pair scenario questions with a business capability transfer map and 4 to 6 company-specific scenario questions bound to the company's real products, users, metrics, and constraints. See [business-scenario-transfer.md](business-scenario-transfer.md).
+
 ### 5. Behavioral and Reflection Questions
 Questions on:
 - conflict
@@ -131,6 +133,10 @@ Questions on:
 
 ### C. Likely Questions
 List the questions in likely interview order.
+
+When the role's business differs from the user's past experience, add:
+- C2. Business capability transfer map (from [business-scenario-transfer.md](business-scenario-transfer.md))
+- C3. Company-specific scenario questions with intent, answer skeleton, recitable answer, and follow-ups
 
 For selected questions, add:
 - why the interviewer may ask this
